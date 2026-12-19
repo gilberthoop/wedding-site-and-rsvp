@@ -615,44 +615,6 @@ export const RSVPCard = () => {
                 disabled={loading}
                 sx={fieldSx}
               />
-
-              <Paper sx={{ padding: 2 }}>
-                <Typography
-                  variant="body1"
-                  sx={{ mb: 1, color: palette.mocha, fontWeight: 600 }}
-                >
-                  Your Presence Is Our Greatest Gift
-                </Typography>
-                <Typography
-                  variant="body2"
-                  sx={{ mb: 1, color: palette.mocha }}
-                >
-                  Your presence at our wedding is truly the greatest gift we
-                  could ask for. ❤️
-                </Typography>
-                <Typography
-                  variant="body2"
-                  sx={{ mb: 1, color: palette.mocha }}
-                >
-                  If you would like to bless us with a gift as we begin this new
-                  chapter together, we would be grateful for a contribution
-                  toward our future together.
-                </Typography>
-                <Typography
-                  variant="body2"
-                  sx={{ mb: 1, color: palette.mocha }}
-                >
-                  For those who prefer the convenience of e-Transfer, you may
-                  send your gift to <strong>williamgilbertgo@gmail.com</strong>
-                </Typography>
-                <Typography
-                  variant="body2"
-                  sx={{ mb: 1, color: palette.mocha }}
-                >
-                  Thank you for celebrating this special moment with us. Your
-                  love, support, and presence mean so much to us!
-                </Typography>
-              </Paper>
             </Box>
 
             {formResponse?.status === "error" && (
@@ -693,6 +655,32 @@ export const RSVPCard = () => {
                 )}
               </Button>
             </Box>
+
+            <Paper sx={{ padding: 2, mt: 4 }}>
+              <Typography
+                variant="body1"
+                sx={{ mb: 1, color: palette.mocha, fontWeight: 600 }}
+              >
+                Your Presence Is Our Greatest Gift
+              </Typography>
+              <Typography variant="body2" sx={{ mb: 1, color: palette.mocha }}>
+                Your presence at our wedding is truly the greatest gift we could
+                ask for. ❤️
+              </Typography>
+              <Typography variant="body2" sx={{ mb: 1, color: palette.mocha }}>
+                If you would like to bless us with a gift as we begin this new
+                chapter together, we would be grateful for a contribution toward
+                our future together.
+              </Typography>
+              <Typography variant="body2" sx={{ mb: 1, color: palette.mocha }}>
+                For those who prefer the convenience of e-Transfer, you may send
+                your gift to <strong>williamgilbertgo@gmail.com</strong>
+              </Typography>
+              <Typography variant="body2" sx={{ mb: 1, color: palette.mocha }}>
+                Thank you for celebrating this special moment with us. Your
+                love, support, and presence mean so much to us!
+              </Typography>
+            </Paper>
           </Box>
         )}
 
